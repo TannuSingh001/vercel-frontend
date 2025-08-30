@@ -1,0 +1,109 @@
+.newsletter-container {
+  background: linear-gradient(135deg, #e0f7ff, #ffffff); /* light sky blue gradient */
+  padding: 40px 20px; /* slightly reduced height */
+  text-align: center;
+  border-radius: 15px;
+  color: #1e1e1e; /* dark text for contrast */
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 4px 20px rgba(30,144,255,0.2); /* subtle shadow */
+  position: relative;
+  overflow: hidden;
+}
+
+/* Optional floating blob for motion */
+.newsletter-container::before {
+  content: "";
+  position: absolute;
+  top: -40%;
+  left: -40%;
+  width: 180%;
+  height: 180%;
+  background: radial-gradient(circle, rgba(30,144,255,0.15) 0%, transparent 70%);
+  animation: newsletterBlob 25s linear infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes newsletterBlob {
+  0% { transform: translate(0,0) rotate(0deg); }
+  50% { transform: translate(20px, 25px) rotate(180deg); }
+  100% { transform: translate(0,0) rotate(360deg); }
+}
+
+/* Content above blob */
+.newsletter-container * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Headings */
+.newsletter-content h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #1e1e1e;
+  font-weight: 700;
+}
+
+.newsletter-content p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form */
+.newsletter-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.newsletter-form input {
+  padding: 10px 15px;
+  font-size: 1rem;
+  border: 1px solid #1e90ff;
+  border-radius: 8px;
+  outline: none;
+  width: 250px;
+  max-width: 80%;
+  transition: 0.3s;
+}
+
+.newsletter-form input:focus {
+  border-color: skyblue;
+  box-shadow: 0 0 8px rgba(30,144,255,0.3);
+}
+
+/* Button */
+.newsletter-form button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #1e90ff;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.newsletter-form button:hover {
+  background-color: #0d71d0;
+  box-shadow: 0 4px 12px rgba(30,144,255,0.4);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .newsletter-content h1 {
+    font-size: 1.6rem;
+  }
+
+  .newsletter-content p {
+    font-size: 1rem;
+  }
+
+  .newsletter-form input {
+    width: 100%;
+  }
+}
+

@@ -1,0 +1,167 @@
+
+.Navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: linear-gradient(90deg, #87cefa, #ffffff); 
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.15);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-radius: 0 0 15px 15px;
+  color: #0f172a;
+  flex-wrap: nowrap;
+  height: 60px;
+}
+
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.nav-logo img {
+  height: 35px; 
+  border-radius: 20px;
+}
+.nav-logo p {
+  font-size: 18px;
+  font-weight: bold;
+}
+.nav-logo span {
+  color: white; /* navy accent */
+  font-family: 'Cursive', sans-serif;
+  letter-spacing: 1px;
+}
+
+
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 18px;
+}
+.nav-menu li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+.nav-menu li a:hover {
+  background: #87ceeb33;
+  color: skyblue;
+}
+.nav-menu li.active a {
+  border-bottom: 2px solid skyblue;
+  color: skyblue;
+}
+
+/* ---------- Right Side ---------- */
+.nav-login-cart {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  position: relative;
+}
+
+/* Login/Logout button */
+.nav-login-cart button {
+  background: skyblue;
+  color: #fff;
+  border: none;
+  padding: 5px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.nav-login-cart button:hover {
+  background: #87cefa;
+  color: #0f172a;
+  transform: scale(1.05);
+}
+
+
+.nav-login-cart img {
+  width: 28px; /* smaller cart icon */
+  cursor: pointer;
+}
+
+
+.nav-vcartcount {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+  min-width: 18px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: #1e3a8a;
+}
+
+
+@media (max-width: 768px) {
+  .Navbar {
+    flex-wrap: nowrap;
+    padding: 8px 10px;
+    height: 60px;
+    position: relative;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  /* Drop-down menu below navbar */
+  .nav-menu {
+    display: none;              /* hidden by default */
+    position: absolute;         /* place below navbar */
+    top: 60px;                  /* height of navbar */
+    left: 0;
+    width: 100%;
+    flex-direction: row;        /* horizontal */
+    gap: 12px;
+    justify-content: center;    /* center horizontally */
+    background: linear-gradient(90deg, #87cefa, #ffffff);
+    padding: 10px 5px;
+    border-radius: 0 0 10px 10px;
+    overflow-x: auto;           /* horizontal scroll if needed */
+    z-index: 99;
+  }
+
+  /* Show menu when active */
+  .nav-menu.active {
+    display: flex;
+  }
+
+  .nav-menu li {
+    width: auto;
+  }
+
+  .nav-menu li a {
+    font-size: 14px;
+    padding: 5px 10px;
+    white-space: nowrap;       /* prevent wrapping */
+  }
+
+  /* Right side icons */
+  .nav-login-cart {
+    justify-content: flex-end;
+    gap: 10px;
+  }
+}
+

@@ -1,0 +1,130 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 100px;
+  background: linear-gradient(to bottom, #fce6ff, #ffffff);
+  gap: 40px;
+}
+
+/* Left content */
+.hero-content {
+  flex: 1;
+}
+
+.tagline {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.hero-title {
+  font-size: 60px;
+  font-weight: bold;
+  line-height: 1.2;
+  color: #000;
+}
+
+.wave {
+  display: inline-block;
+  animation: waveAnim 1.5s infinite;
+}
+
+@keyframes waveAnim {
+  0% { transform: rotate(0deg); }
+  20% { transform: rotate(15deg); }
+  40% { transform: rotate(-10deg); }
+  60% { transform: rotate(15deg); }
+  80% { transform: rotate(-5deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.hero-btn {
+  margin-top: 30px;
+  padding: 12px 25px;
+  font-size: 16px;
+  font-weight: 600;
+  background: skyblue;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.hero-btn:hover {
+  background: #1e90ff;
+}
+
+/* Right image */
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* -------------------- Responsive Media Queries -------------------- */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .hero {
+    padding: 40px 50px;
+  }
+
+  .hero-title {
+    font-size: 45px;
+  }
+
+  .hero-btn {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+}
+
+/* Mobile landscape */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column; /* Stack vertically */
+    text-align: center;
+    padding: 40px 30px;
+  }
+
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .hero-image {
+    margin-top: 20px;
+  }
+}
+
+/* Mobile portrait */
+@media (max-width: 480px) {
+  .hero {
+    padding: 30px 20px;
+  }
+
+  .tagline {
+    font-size: 12px;
+  }
+
+  .hero-title {
+    font-size: 28px;
+  }
+
+  .hero-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .hero-image img {
+    width: 90%;
+  }
+}
+

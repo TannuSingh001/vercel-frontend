@@ -1,0 +1,91 @@
+
+.relative-product {
+  width: 100%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+}
+
+
+.relative-product h1 {
+  font-size: 28px;
+  font-weight: 600;
+  text-align: center;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+/* Divider */
+.relative-product hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, #ff8a00, #e52e71);
+  width: 80px;
+  margin: 0 auto 30px auto;
+  border-radius: 10px;
+}
+
+
+.relatedproduct-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 10px;
+}
+
+.relatedproduct-items .item {
+  background: #fafafa;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+}
+
+.relatedproduct-items .item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Product Image */
+.relatedproduct-items .item img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+/* Product Name */
+.relatedproduct-items .item h3 {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 10px;
+  min-height: 40px;
+}
+
+/* Price Section */
+.relatedproduct-items .price {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+}
+
+.relatedproduct-items .price .new-price {
+  font-size: 18px;
+  font-weight: 600;
+  color: #e52e71;
+}
+
+.relatedproduct-items .price .old-price {
+  font-size: 14px;
+  color: #777;
+  text-decoration: line-through;
+}
